@@ -1,0 +1,7 @@
+C:/Users/Usha Gupta/Documents/scope/CMakeFiles/edit_cache.dir
+C:/Users/Usha Gupta/Documents/scope/CMakeFiles/rebuild_cache.dir
+C:/Users/Usha Gupta/Documents/scope/src/CMakeFiles/scope_app.dir
+C:/Users/Usha Gupta/Documents/scope/src/CMakeFiles/edit_cache.dir
+C:/Users/Usha Gupta/Documents/scope/src/CMakeFiles/rebuild_cache.dir
+C:/Users/Usha Gupta/Documents/scope/src/CMakeFiles/scope_app_autogen_timestamp_deps.dir
+C:/Users/Usha Gupta/Documents/scope/src/CMakeFiles/scope_app_autogen.dir

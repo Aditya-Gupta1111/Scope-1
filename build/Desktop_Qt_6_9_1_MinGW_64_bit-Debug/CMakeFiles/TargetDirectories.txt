@@ -1,0 +1,7 @@
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/CMakeFiles/scope_app.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/CMakeFiles/edit_cache.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/CMakeFiles/rebuild_cache.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/CMakeFiles/scope_app_autogen_timestamp_deps.dir
+C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/CMakeFiles/scope_app_autogen.dir

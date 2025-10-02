@@ -1,0 +1,226 @@
+\documentclass[12pt]{article}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{color}
+\usepackage{enumitem}
+\geometry{margin=1in}
+
+\title{Documentation of MainWindow.cpp (Qt/C++ Oscilloscope Application)}
+\author{Auto-generated with AI assistance}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document provides a detailed explanation of the implementation of the `MainWindow.cpp` file for a Qt/C++ oscilloscope and signal generator application. It highlights which parts were directly ported from the original .NET (VB.NET) code and which were newly designed or significantly changed. The goal is to make the codebase understandable for future maintainers, including sections for code that is currently unclear or requires further clarification.
+\end{abstract}
+
+\tableofcontents
+
+\section{Introduction}
+The `MainWindow.cpp` file implements the main window and core logic for a Qt-based oscilloscope, waveform generator, and digital I/O tool. The application is a port and extension of a previous .NET (VB.NET) project, with many features re-implemented in C++/Qt and some new features and UI improvements.
+
+\section{High-Level Architecture}
+\begin{itemize}
+    \item The application is structured around a `MainWindow` class, which manages the UI and coordinates between serial communication, plotting, waveform generation, and measurement logic.
+    \item Key components include:
+    \begin{itemize}
+        \item Serial communication handler (`SerialHandler`)
+        \item Plotting manager (`PlotManager`)
+        \item DDS waveform generator (`DDSGenerator`)
+        \item Digital I/O handler (`DigitalIO`)
+        \item Waveform exporter (`WaveformExporter`)
+    \end{itemize}
+    \item The UI is built using Qt widgets, with tabs for oscilloscope, DDS generator, Bode plot, and digital I/O.
+\end{itemize}
+
+\section{User Interface Layout}
+\subsection{Top Control Bar}
+\begin{itemize}
+    \item Serial port selection and connect/disconnect button
+    \item Acquisition controls: Run, Stop, Abort
+    \item Measurement Edit button
+\end{itemize}
+\subsection{Main Area}
+\begin{itemize}
+    \item Left: Oscilloscope or Bode plot (depending on tab)
+    \item Right: Tabbed panel for Scope, DDS Gen, Bode Plot, Digital
+\end{itemize}
+\subsection{Scope Tab}
+\begin{itemize}
+    \item Display mode (Both, CH1, CH2, XY, FFT)
+    \item Sample rate selection
+    \item Run mode (Continuous, Overwrite, Add)
+    \item Channel gain/offset controls
+    \item Trigger controls
+    \item Export, raw ADC display, measurement box
+\end{itemize}
+\subsection{Other Tabs}
+\begin{itemize}
+    \item DDS Gen: Waveform selection, frequency, start/stop
+    \item Bode Plot: Plot area, sweep controls, export
+    \item Digital: Frequency generator, digital I/O, student info
+\end{itemize}
+
+\section{Oscilloscope Data Acquisition}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item Serial protocol for data capture, trigger, and gain/offset commands
+    \item Data conversion from ADC to voltage using calibration equations
+    \item Sample rate logic and timebase calculation
+    \item Run modes: Continuous, Overwrite, Add (with trigger logic)
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item Use of Qt signals/slots for UI and data flow
+    \item Real-time plotting with QCustomPlot
+    \item Improved buffer management and averaging for high sample rates
+    \item More robust trigger and acquisition state handling
+\end{itemize}
+
+\section{Triggering Logic}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item Trigger source, polarity, and level commands
+    \item Calculation of trigger voltage from slider value and gain
+    \item Overwrite/Add mode logic for collecting multiple traces
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item UI feedback for trigger level validity
+    \item Debug/test functions for trigger setup
+    \item Improved trigger condition checking (signal variation threshold)
+\end{itemize}
+
+\section{Waveform Generation (DDS)}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item DDS table generation for sine, square, triangle, ramp up/down
+    \item Frequency and phase step calculation
+    \item Command sequence for setting period, samples, and waveform data
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item Support for loading arbitrary waveforms from CSV
+    \item Improved handling of low-frequency cycle stretching
+    \item Defensive checks for command/data sizes
+    \item More detailed debug output
+\end{itemize}
+
+\section{Bode Plot and Sweep}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item Logarithmic frequency sweep array generation
+    \item Amplitude and phase extraction using sine fitting
+    \item Magnitude/phase calculation and plotting
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item Use of QCustomPlot for dual-axis Bode plot
+    \item Smoothing with moving average
+    \item Export to CSV
+    \item UI progress bar and controls
+\end{itemize}
+
+\section{Digital I/O}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item Digital frequency generator logic (divider/index calculation)
+    \item Digital output and input commands
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item UI for digital I/O and frequency generator
+    \item Student info fields
+\end{itemize}
+
+\section{Measurement Display and Editing}
+\subsection{Ported from .NET}
+\begin{itemize}
+    \item Measurement calculations: peak-to-peak, mean, amplitude, frequency, period, max, min
+    \item Zero-crossing method for frequency/period
+\end{itemize}
+\subsection{New/Changed in Qt}
+\begin{itemize}
+    \item Floating, draggable measurement box
+    \item Measurement edit dialog for selecting visible measurements
+    \item Per-channel measurement visibility
+    \item UI styling and color coding
+\end{itemize}
+
+\section{Comparison Table: .NET vs Qt/C++}
+\begin{center}
+\begin{tabular}{|l|l|l|}
+\hline
+Feature & .NET (VB.NET) & Qt/C++ (This Project) \\
+\hline
+UI Framework & Windows Forms & Qt Widgets \\
+Serial Protocol & Custom, 3-byte commands & Same protocol, ported \\
+Oscilloscope Plot & ZedGraph & QCustomPlot \\
+Trigger Logic & Overwrite/Add/Continuous & Same, with improved state handling \\
+DDS Generation & Sine, Square, etc. & Same + Arbitrary waveform support \\
+Bode Plot & Log sweep, sine fit & Same, with dual-axis plot \\
+Digital I/O & Frequency gen, I/O & Same, with new UI \\
+Measurement Edit & N/A or basic & Full dialog, per-channel, floating box \\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Unclear/To Be Clarified Sections}
+\begin{itemize}
+    \item Some buffer management and averaging logic (see code comments)
+    \item Details of the original .NET trigger condition (was it more complex?)
+    \item Any calibration constants or magic numbers (e.g., 3.78V offset)
+    \item The exact meaning of some protocol bytes (see sendGainCommand, sendOffsetCommand)
+    \item The logic for DDS phase step and nextPowerOf2 (is this optimal?)
+    \item Any code marked as stub or TODO in the source
+\end{itemize}
+
+\section{Appendix: Key Code Snippets}
+\subsection{Oscilloscope Data Conversion}
+\begin{lstlisting}[language=C++]
+// ADC to voltage conversion (ported from VB.NET)
+double voltage = (((adcValue * 10.0 / 128.0) - 10.0 + OC1) * scaleFactor / ch1Gain) + OC1 + fixedOffset + ch1UIOffset;
+voltage -= 3.78; // Apply fixed -8.89V offset
+\end{lstlisting}
+
+\subsection{Trigger Level Calculation}
+\begin{lstlisting}[language=C++]
+// VB.NET trigger level calculation: (value * 10.0 / 2048 - 10.0) / gain
+voltage = (trigLevel * 10.0 / 2048.0 - 10.0) / gain;
+\end{lstlisting}
+
+\subsection{DDS Phase Step Calculation}
+\begin{lstlisting}[language=C++]
+double phase_step_temp = (frequency * pow(2, 16)) / fclock;
+int phase_step_int = static_cast<int>(std::floor(phase_step_temp));
+int step = nextPowerOf2(phase_step_int);
+\end{lstlisting}
+
+\subsection{Measurement Calculation}
+\begin{lstlisting}[language=C++]
+double minV = *std::min_element(buffer.begin(), buffer.end());
+double maxV = *std::max_element(buffer.begin(), buffer.end());
+double pkpk = maxV - minV;
+double mean = std::accumulate(buffer.begin(), buffer.end(), 0.0) / buffer.size();
+// Zero-crossing for frequency
+for (int i = 1; i < n; ++i) {
+    if ((buffer[i-1] < mean && buffer[i] >= mean) || (buffer[i-1] > mean && buffer[i] <= mean)) {
+        // ...
+    }
+}
+\end{lstlisting}
+
+\section{References}
+\begin{itemize}
+    \item Original .NET (VB.NET) oscilloscope project source code
+    \item Qt and QCustomPlot documentation
+    \item Serial communication protocol documentation
+\end{itemize}
+
+\end{document} 

@@ -1,0 +1,38 @@
+# ninja log v6
+41	620	7738726213880829	src/scope_app_autogen/timestamp	e9419e21e625d918
+6985	15675	7728843622094822	src/CMakeFiles/scope_app.dir/DDSGenerator.cpp.obj	5816dba16a7a3309
+781	5174	7736107889057528	src/CMakeFiles/scope_app.dir/SerialHandler.cpp.obj	9472a7ab1c81b7b3
+41	620	7738726213880829	src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+41	620	7738726213880829	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/timestamp	e9419e21e625d918
+41	620	7738726213880829	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+7009	16164	7728843622320156	src/CMakeFiles/scope_app.dir/WaveformExporter.cpp.obj	5059720d8e73ac5f
+6997	13809	7728843622219422	src/CMakeFiles/scope_app.dir/DigitalIO.cpp.obj	dd93e6910cf8b69c
+3625	22588	7736085412280836	src/CMakeFiles/scope_app.dir/PlotManager.cpp.obj	aaf7982a038615e4
+3779	13938	7737829021366139	src/CMakeFiles/scope_app.dir/main.cpp.obj	b8bc27b7f6f610c7
+623	15910	7738726219680083	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	fc2696fae987a506
+3768	23584	7737829021366139	src/CMakeFiles/scope_app.dir/scope_app_autogen/mocs_compilation.cpp.obj	a24ac41a3a9e4601
+7049	72827	7728843622725677	src/CMakeFiles/scope_app.dir/qcustomplot.cpp.obj	1c3d38bc38261ff7
+15911	125093	7738726372563311	src/scope_app.exe	3f13b49dc18bb36d
+68	2327	7744553676538652	build.ninja	ed0e83305b5917c
+100	9260	7744553770311942	src/scope_app_autogen/timestamp	e9419e21e625d918
+100	9260	7744553770311942	src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+100	9260	7744553770311942	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/timestamp	e9419e21e625d918
+100	9260	7744553770311942	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+9361	15497	7744553773969227	src/CMakeFiles/scope_app.dir/DigitalIO.cpp.obj	d8a20663d16c7585
+9310	16399	7744553773458529	src/CMakeFiles/scope_app.dir/SerialHandler.cpp.obj	62128c5a0294daff
+9347	16755	7744553773823903	src/CMakeFiles/scope_app.dir/DDSGenerator.cpp.obj	46562b590bae6f04
+9386	17270	7744553774211035	src/CMakeFiles/scope_app.dir/WaveformExporter.cpp.obj	81450fdfd3e9b41c
+9275	42032	7744553773113219	src/CMakeFiles/scope_app.dir/main.cpp.obj	5a0a919f4b91ce03
+9325	43239	7744553773603519	src/CMakeFiles/scope_app.dir/PlotManager.cpp.obj	d3e7b01bce4e4631
+9293	47997	7744553773288512	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	fde16e609f33146c
+9263	57742	7744553772992599	src/CMakeFiles/scope_app.dir/scope_app_autogen/mocs_compilation.cpp.obj	3e547c870b676d38
+9396	73347	7744553774310038	src/CMakeFiles/scope_app.dir/qcustomplot.cpp.obj	2cda3358dc8b4e07
+73348	183467	7744554413833565	src/scope_app.exe	78c2b42d8bb816d2
+117	3549	7754686146021366	src/scope_app_autogen/timestamp	e9419e21e625d918
+117	3549	7754686146021366	src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+117	3549	7754686146021366	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/timestamp	e9419e21e625d918
+117	3549	7754686146021366	C:/Users/Usha Gupta/Documents/scope/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/src/scope_app_autogen/mocs_compilation.cpp	e9419e21e625d918
+3617	7875	7754686148290427	src/CMakeFiles/scope_app.dir/SerialHandler.cpp.obj	62128c5a0294daff
+3575	14315	7754686147876848	src/CMakeFiles/scope_app.dir/main.cpp.obj	5a0a919f4b91ce03
+3633	15192	7754686148447983	src/CMakeFiles/scope_app.dir/PlotManager.cpp.obj	d3e7b01bce4e4631
+3554	22843	7754686147653280	src/CMakeFiles/scope_app.dir/scope_app_autogen/mocs_compilation.cpp.obj	3e547c870b676d38

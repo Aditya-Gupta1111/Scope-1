@@ -1,0 +1,80 @@
+# ninja log v6
+119	732	7750340679114348	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+119	732	7750340679114348	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+119	732	7750340679114348	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+2007	7853	7747884408523106	src/CMakeFiles/scope_app.dir/SerialHandler.cpp.obj	81a41287efb05611
+17732	24866	7742741361992950	src/CMakeFiles/scope_app.dir/DDSGenerator.cpp.obj	316cd053ac09052b
+119	732	7750340679114348	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+17748	23605	7742741362163109	src/CMakeFiles/scope_app.dir/DigitalIO.cpp.obj	cb66f81c379902be
+17757	25023	7742741362245043	src/CMakeFiles/scope_app.dir/WaveformExporter.cpp.obj	2c3b5d146e42ecf1
+9425	32236	7749631460369147	src/CMakeFiles/scope_app.dir/main.cpp.obj	fab22aeacad479f5
+483	12459	7745015717134473	src/CMakeFiles/scope_app.dir/PlotManager.cpp.obj	ac70135f09f83c0c
+735	17243	7750340685351864	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+9409	53732	7749631460209326	src/CMakeFiles/scope_app.dir/scope_app_autogen/mocs_compilation.cpp.obj	d8569d3eba801704
+17765	69600	7742741362330260	src/CMakeFiles/scope_app.dir/qcustomplot.cpp.obj	37adf638ba914d60
+17243	129472	7750340850441948	src/scope_app.exe	78c2b42d8bb816d2
+79	920	7753100384448915	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+79	920	7753100384448915	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+79	920	7753100384448915	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+79	920	7753100384448915	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+923	17301	7753100392858663	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+68	888	7753115387674047	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+68	888	7753115387674047	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+68	888	7753115387674047	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+68	888	7753115387674047	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+94	1053	7753116585106575	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+94	1053	7753116585106575	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+94	1053	7753116585106575	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+94	1053	7753116585106575	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+75	1664	7753118749074905	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+75	1664	7753118749074905	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+75	1664	7753118749074905	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+75	1664	7753118749074905	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+61	853	7753119203446629	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+61	853	7753119203446629	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+61	853	7753119203446629	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+61	853	7753119203446629	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+28	440	7755482805954412	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+28	440	7755482805954412	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+28	440	7755482805954412	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+28	440	7755482805954412	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+442	12335	7755482810085334	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+12336	90558	7755482929029891	src/scope_app.exe	78c2b42d8bb816d2
+159	617	7755738425381569	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+159	617	7755738425381569	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+159	617	7755738425381569	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+159	617	7755738425381569	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+620	17970	7755738429992102	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+17970	127574	7755738603418580	src/scope_app.exe	78c2b42d8bb816d2
+50	890	7755754532329682	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+50	890	7755754532329682	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+50	890	7755754532329682	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+50	890	7755754532329682	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+892	19271	7755754540742746	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+19271	164482	7755754724532764	src/scope_app.exe	78c2b42d8bb816d2
+69	659	7755763803937361	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+69	659	7755763803937361	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+69	659	7755763803937361	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+69	659	7755763803937361	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+661	20084	7755763809866165	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+20085	138075	7755764004091982	src/scope_app.exe	78c2b42d8bb816d2
+41	478	7756233933568326	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+41	478	7756233933568326	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+41	478	7756233933568326	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+41	478	7756233933568326	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+481	13389	7756233937975064	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+13390	144398	7756234066952683	src/scope_app.exe	78c2b42d8bb816d2
+22	509	7798755986537550	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+22	509	7798755986537550	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+22	509	7798755986537550	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+22	509	7798755986537550	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+28	493	7798756714935382	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+28	493	7798756714935382	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+28	493	7798756714935382	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+28	493	7798756714935382	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+37	498	7798756968249530	src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+37	498	7798756968249530	src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+37	498	7798756968249530	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/timestamp	b61f855f1fc12ecf
+37	498	7798756968249530	C:/Users/Usha Gupta/Documents/scope/src/scope_app_autogen/mocs_compilation.cpp	b61f855f1fc12ecf
+499	13128	7798756972871012	src/CMakeFiles/scope_app.dir/MainWindow.cpp.obj	ab9add1d0ba83a79
+13128	137630	7798757099173622	src/scope_app.exe	78c2b42d8bb816d2
